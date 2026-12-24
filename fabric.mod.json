@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1, "id": "incursion", "version": "1.0.0", "name": "Incursion", "environment": "*",
+  "entrypoints": { "main": ["com.galang.incursion.Incursion"], "client": ["com.galang.incursion.IncursionClient"] },
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "java": ">=21", "fabric-api": "*" }
+}
